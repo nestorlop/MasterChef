@@ -21,15 +21,15 @@ public class RecipeController {
     
     private final RecipeService recipeService;
     
-    @PostMapping("/televidente")
+    @PostMapping("/viewer")
     @Operation(summary = "Registrar receta de televidente")
-    public ResponseEntity<RecipeResponse> createTelevidente(@Valid @RequestBody RecipeRequest request) {
+    public ResponseEntity<RecipeResponse> createViewer(@Valid @RequestBody RecipeRequest request) {
         return ResponseEntity.ok(recipeService.createRecipe(request, ChefType.VIEWER));
     }
     
-    @PostMapping("/participante")
+    @PostMapping("/participant")
     @Operation(summary = "Registrar receta de participante")
-    public ResponseEntity<RecipeResponse> createParticipante(@Valid @RequestBody RecipeRequest request) {
+    public ResponseEntity<RecipeResponse> createParticipant(@Valid @RequestBody RecipeRequest request) {
         return ResponseEntity.ok(recipeService.createRecipe(request, ChefType.PARTICIPANT));
     }
     

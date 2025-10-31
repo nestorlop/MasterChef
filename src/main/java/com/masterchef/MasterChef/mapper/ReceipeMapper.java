@@ -1,6 +1,7 @@
 package com.masterchef.MasterChef.mapper;
+
 import com.masterchef.MasterChef.model.dto.Request.RecipeRequest;
-import com.masterchef.MasterChef.model.dto.Response.RecetaResponse;
+import com.masterchef.MasterChef.model.dto.Response.RecipeResponse;
 import com.masterchef.MasterChef.model.entity.Recipe;
 import com.masterchef.MasterChef.model.entity.enums.ChefType;
 import org.mapstruct.Mapper;
@@ -16,5 +17,5 @@ public interface ReceipeMapper {
     @Mapping(target = "consecutivo", ignore = true)
     Recipe toEntity(RecipeRequest request, ChefType tipo);
     
-    RecetaResponse toResponse(Recipe receta);
+    RecipeResponse toResponse(Recipe receta);
 }

@@ -3,7 +3,7 @@ import lombok.Data;
 import com.masterchef.MasterChef.model.entity.enums.ChefType;
 import java.util.List;
 @Data
-public class RecetaResponse {
+public class RecipeResponse {
     private String id;
     private Long consecutivo;
     private String titulo;
